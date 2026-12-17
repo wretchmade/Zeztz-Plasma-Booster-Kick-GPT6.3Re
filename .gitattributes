@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.blend binary
+*.vdb binary
+*.npz.xz binary
+*.webp binary
